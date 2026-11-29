@@ -1,0 +1,4 @@
+build*/
+*.sqlite
+*.sqlite-*
+.DS_Store
